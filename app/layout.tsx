@@ -2,8 +2,8 @@ import type { Metadata } from 'next'
 import './globals.css'
 
 export const metadata: Metadata = {
-  title: 'Lyra App',
-  description: 'Built with Next.js, TypeScript, Tailwind CSS, and shadcn/ui',
+  title: 'Lyzr Credit Calculator',
+  description: 'Estimate the cost of your AI agent application with our interactive credit calculator',
 }
 
 export default function RootLayout({

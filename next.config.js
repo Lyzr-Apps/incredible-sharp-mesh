@@ -19,11 +19,6 @@ const nextConfig = {
     ignoreBuildErrors: true,
   },
 
-  // Enable experimental features if needed
-  experimental: {
-    // Add experimental features here if needed
-  },
-
   // Configure headers for security and iframe embedding
   async headers() {
     return [
